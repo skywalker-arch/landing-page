@@ -11,6 +11,7 @@ function App() {
     } else {
       document.documentElement.classList.remove
       ('dark');
+      jik
 
       localStorage.setItem('theme', 'light');
       
