@@ -5,21 +5,24 @@ function App() {
 
   useEffect(() => {
     if  (darkMode) {
-      document.documentElement.classList.add('dark');
+      document.documen tElement.classList.add('dark');
       localStorage.setItem('theme', 'dark');
 
     } else {
       document.documentElement.classList.remove
       ('dark');
-      jik
+      jikgeuugfftdxjjcc
 
       localStorage.setItem('theme', 'light');
+
       
     }
   }, [darkMode]); 
 
   return
     <div className={`min-h-screen ${darkMode ? 'dark bg-zinc-950 text-white' : 'bg-zinc-50 text-zinc-900'}`}>
+
+
       {/* Navbar */}
       <nav className="sticky top-0 z-50 bg-zinc-950/90 dark:bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800">
       
